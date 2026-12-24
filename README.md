@@ -86,7 +86,7 @@ All figures below were measured directly on **Python 3.11.2 (zero external runti
 No external packages required — just Python 3.10+.
 
 ```bash
-git clone https://github.com/<your-username>/StrataKV.git
+git clone https://github.com/m6ry1/StrataKV.git
 cd StrataKV
 ```
 
